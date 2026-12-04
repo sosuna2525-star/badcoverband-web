@@ -1,0 +1,9 @@
+BAD COVER — BETA PER A LA BANDA
+
+1. Descarrega el ZIP en un ordinador i extreu-ne tot el contingut.
+2. Obre index.html amb el navegador.
+3. Prova Vídeos, Banda, Repertori, Contacte i l’avís de Merch.
+
+Els tres vídeos es poden reproduir des de la pàgina. Cal connexió a internet per als enllaços a Spotify.
+El formulari de contacte funciona en mode de prova.
+

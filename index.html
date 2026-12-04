@@ -1,413 +1,133 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ca">
 <head>
-  <!-- Theme Made By www.w3schools.com - No Copyright -->
-  <title>Bad Cover</title>
-  <meta name="description" content="Bad Cover, Good Groove" />
-  <meta property="og:description" content="Bad Cover, Good Groove" />
-  <meta name="keywords" content="Bad Cover, music band, funk, pop." />
-  <!-- small browser icon -->
-  <link rel="icon" type="image/x-icon" href="assets/img/badcoverlogo.png">
-  
-  <!-- whatsapp image when you share the page link -->
-  <meta property="og:type" content="website" />
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <!-- Bootstrap stuff -->
-  <!-- Tried with version 5 but the Carousel stop working properly -->
-  <!-- NOTE: In the grids col-xs-4 should change to col-4 if version changes -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-  <link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet" type="text/css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-  <style>
-  /*body {
-    font: 400 15px/1.8 Lato, sans-serif;
-    color: #777;
-  }*/
-  body a {
-    color: #f5f5f5;
-    text-decoration: none;
-  }
-  body a:hover {
-    color: #777;
-    text-decoration: none;
-  }
-  /*
-  h3, h4 {
-    margin: 10px 0 30px 0;
-    letter-spacing: 10px;      
-    font-size: 20px;
-    color: #111;
-  }
-  */
-  /*IMPORTANT: Afecta a les separacions horitz i verti de tots els blocs
-  /*
-  .container {
-    padding: 80px 120px;
-  }
-  */
-  /*
-  .person {
-    border: 10px solid transparent;
-    margin-bottom: 25px;
-    width: 80%;
-    height: 80%;
-    opacity: 0.7;
-  }
-  .person:hover {
-    border-color: #f1f1f1;
-  }
-  */
-  .carousel-inner img {
-    /*-webkit-filter: grayscale(90%);*/
-    /*filter: grayscale(90%);*/ /* make all photos black and white */ 
-    width: 100%; /* Set width to 100% */
-    /*margin: auto;*/
-  }
-  .carousel-caption h3 {
-    color: #fff !important;
-  }
-  @media (max-width: 600px) {
-    .carousel-caption {
-      display: none; /* Hide the carousel text when the screen is less than 600 pixels wide */
-    }
-  }
-  .bg-1 {
-    #background: #2d2d30;
-    background: black;
-    color: #bdbdbd;
-  }
-  .bg-1 h3 {color: #fff;}
-  .bg-1 p {font-style: italic;}
-  /*
-  .list-group-item:first-child {
-    border-top-right-radius: 0;
-    border-top-left-radius: 0;
-  }
-  .list-group-item:last-child {
-    border-bottom-right-radius: 0;
-    border-bottom-left-radius: 0;
-  }
-  .thumbnail {
-    padding: 0 0 15px 0;
-    border: none;
-    border-radius: 0;
-  }
-  .thumbnail p {
-    margin-top: 15px;
-    color: #555;
-  }
-  */
-  .btn {
-    padding: 10px 20px;
-    background-color: #333;
-    color: #f1f1f1;
-    border-radius: 0;
-    transition: .2s;
-  }
-  .btn:hover, .btn:focus {
-    border: 1px solid #333;
-    background-color: #fff;
-    color: #000;
-  }
-  /*
-  .modal-header, h4, .close {
-    background-color: #333;
-    color: #fff !important;
-    text-align: center;
-    font-size: 30px;
-  }
-  .modal-header, .modal-body {
-    padding: 40px 50px;
-  }
-  */
-  .nav-tabs li a {
-    color: #777;
-  }
-  
-  .navbar {
-    font-family: Montserrat, sans-serif;
-    margin-bottom: 0;
-    /*background-color: #2d2d30;*/
-    background-color: black;
-    border: 0;
-    font-size: 11px !important;
-    letter-spacing: 4px;
-    opacity: 0.9;
-  }
-  .navbar li a, .navbar .navbar-brand { 
-    color: #d5d5d5 !important;
-  }
-  .navbar-nav li a:hover {
-    color: #fff !important;
-  }
-  .navbar-nav li.active a {
-    color: #fff !important;
-    background-color: #29292c !important;
-  }
-  .navbar-default .navbar-toggle {
-    border-color: transparent;
-  }
-  .open .dropdown-toggle {
-    color: #fff;
-    background-color: #555 !important;
-  }
-  .dropdown-menu li a {
-    color: #000 !important;
-  }
-  .dropdown-menu li a:hover {
-    background-color: red !important;
-  }
-  /*
-  footer {
-    background-color: #2d2d30;
-    color: #f5f5f5;
-    padding: 32px;
-  }
-  footer a {
-    color: #f5f5f5;
-  }
-  footer a:hover {
-    color: #777;
-    text-decoration: none;
-  }  
-  .form-control {
-    border-radius: 0;
-  }
-  textarea {
-    resize: none;
-  }
-  */
-  footer a {
-    color: #f5f5f5;
-  }
-  footer a:hover {
-    color: #777;
-    text-decoration: none;
-  } 
-  /*img {
-    width: 150px;
-    height: 100px;
-    border: 1px solid #000;
-    margin: 10px 0;
-  }
-  .scale-down {
-    object-fit: scale-down;
-  }*/
-    .carousel-inner > .item > img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
-    .formation li { margin-bottom: 1.5em; }
-    .formation img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: .5em; }
-    .formation strong { color: #fff; }
-    .setlist { max-width: 38em; margin: 0 auto 2em; line-height: 1.8; }
-    #contacte { padding-top: 50px; padding-bottom: 36px; }
-    .contact-form { max-width: 36em; margin: 1.5em auto 0; }
-    .contact-form .form-control { font-size: 16px; }
-  </style>
+  <title>Bad Cover | Funk i soul en directe</title>
+  <meta name="description" content="Bad Cover, banda de versions de pop, soul i funk en directe de Sant Cugat del Vallès.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/badcoverlogo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/bad-cover-home.css">
+  <script src="assets/js/home-motion.js" defer></script>
 </head>
-
-<body id="myPage" data-spy="scroll" data-target=".navbar" data-offset="154" class="bg-1">
-
-<nav class="navbar navbar-default navbar-fixed-top">
-  <div class="container-fluid">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>                        
-      </button>
-      <a class="navbar-brand" href="#myPage" style="height: 154px; padding: 5px 15px;">
-        <img src="assets/img/badcoverlogo.png" alt="Bad Cover" width="144" height="144" style="object-fit: contain;">
-      </a>
-    </div>
-    <div class="collapse navbar-collapse" id="myNavbar">
-      <ul class="nav navbar-nav navbar-right">
-        <!--<li><a href="#myPage">HOME</a></li>-->
-        <li><a href="#band">BAND</a></li>
-        <li><a href="#video">VIDEO</a></li>
-        <li><a href="#songs">SONGS</a></li>
-        <li><a href="#contacte">CONTACTE</a></li>
-        <li><a href="botiga.html">BOTIGA</a></li>
-        <!--<li class="dropdown">
-          <a class="dropdown-toggle" data-toggle="dropdown" href="#">MORE
-          <span class="caret"></span></a>
-          <ul class="dropdown-menu">
-            <li><a href="#">Merchandise</a></li>
-            <li><a href="#">Extras</a></li>
-            <li><a href="#">Media</a></li> 
-          </ul>
-        </li>
-        <li><a href="#"><span class="glyphicon glyphicon-search"></span></a></li>-->
-      </ul>
-    </div>
-  </div>
-</nav>
-
-<!-- ---------------------------- -->
-<!-- ------   CAROUSEL----------- -->
-<!-- ---------------------------- -->
-
-<div id="myCarousel" class="carousel slide" data-ride="carousel" style='padding-top:154px'>
-    <!-- Indicators -->
-    <ol class="carousel-indicators">
-      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
-      <li data-target="#myCarousel" data-slide-to="1"></li>
-      <li data-target="#myCarousel" data-slide-to="2"></li>
-    </ol>
-
-    <!-- Wrapper for slides -->
-    <div class="carousel-inner" role="listbox">
-      <div class="item active">
-        <img src="assets/img/bad-cover-2026/banda-directe.jpg" alt="Bad Cover en directe a la sala UREF">
-        <div class="carousel-caption"><p>Sala UREF, La Floresta · 14/11/2026</p></div>
+<body id="myPage">
+  <header class="top">
+    <a class="brand" href="#myPage"><img src="assets/img/badcoverlogo.png" alt="Bad Cover, inici" width="58" height="58"><span aria-hidden="true">Bad Cover</span></a>
+    <button class="menu-toggle" type="button" aria-label="Menú de navegació" aria-controls="main-nav" aria-expanded="false" hidden><span aria-hidden="true">⋯</span></button>
+    <nav id="main-nav" class="nav" aria-label="Menú principal">
+      <a href="#myPage">Inici</a><a href="#band">Banda</a><a href="#video">Vídeos</a><a href="#songs">Repertori</a><a href="#contacte">Contacte</a><a class="merch" href="botiga.html">Merch</a>
+    </nav>
+  </header>
+  <a class="skip-link" href="#contingut">Ves al contingut</a><main id="contingut">
+    <section class="hero" id="myCarousel" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <video class="hero-film" data-film muted playsinline preload="none" aria-hidden="true"
+               poster="assets/img/bad-cover-2026/banda-directe.jpg"
+               data-src="assets/video/crazy-uref-2026.mp4"></video>
       </div>
-      <div class="item">
-        <img src="assets/img/bad-cover-2026/banda-grup.jpg" alt="Fotografia de grup de Bad Cover">
-        
+      <div class="vinyl-motion" aria-hidden="true"><span></span></div>
+      <div class="hero-inner">
+        <p class="hero-kicker">Funk · Soul · R&amp;B en directe</p>
+        <h1 id="hero-title"><span>Bad</span> <span>Cover</span></h1>
+        <p class="hero-copy">La primera la reconeixes.<br>A la segona ja balles.</p>
+        <div class="actions">
+          <a class="button" href="#video">Veure vídeos</a>
+          <a class="button secondary" href="#contacte">Contractació</a>
+        </div>
       </div>
-      <div class="item">
-        <img src="assets/img/bad-cover-2026/banda-public.jpg" alt="El públic de Bad Cover a la sala UREF">
-        <div class="carousel-caption"><p>Sala UREF, La Floresta · 14/11/2026</p></div>
+      <div class="hero-meta"><span>Sala UREF · La Floresta</span><button type="button" data-motion hidden>Posa en pausa</button></div>
+    </section>
+    <div class="stage-cut" aria-hidden="true"></div>
+    <section class="banded" id="video">
+      <div class="wrap"><p class="section-label">En directe · Sala UREF, la Floresta</p><h2>Així sona Bad Cover</h2>
+        <div class="video-grid">
+          <article>
+            <h3>Crazy</h3>
+            <video controls playsinline preload="none" poster="assets/img/bad-cover-2026/banda-directe.jpg" aria-label="Crazy · Sala UREF">
+              <source src="assets/video/crazy-uref-live.mp4" type="video/mp4">
+              <a href="assets/video/crazy-uref-live.mp4">Obre el vídeo</a>
+            </video>
+          </article>
+          <article>
+            <h3>Back to Black</h3>
+            <video controls playsinline preload="none" poster="assets/img/bad-cover-2026/banda-directe.jpg" aria-label="Back to Black · Sala UREF">
+              <source src="assets/video/back-to-black-uref-live.mp4" type="video/mp4">
+              <a href="assets/video/back-to-black-uref-live.mp4">Obre el vídeo</a>
+            </video>
+          </article>
+          <article>
+            <h3>It’s Raining Men</h3>
+            <video controls playsinline preload="none" poster="assets/img/bad-cover-2026/banda-directe.jpg" aria-label="It’s Raining Men · Sala UREF">
+              <source src="assets/video/its-raining-men-uref-live.mp4" type="video/mp4">
+              <a href="assets/video/its-raining-men-uref-live.mp4">Obre el vídeo</a>
+            </video>
+          </article>
+        </div>
       </div>
-    </div>
-
-    <!-- Left and right controls -->
-    <a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">
-      <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-      <span class="sr-only">Previous</span>
-    </a>
-    <a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">
-      <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-      <span class="sr-only">Next</span>
-    </a>
-</div>
-
-<!-- ---------------------------- -->
-<!-- ---  END CAROUSEL----------- -->
-<!-- ---------------------------- -->
-
-<!-- ---------------------------- -->
-<!-- ---   BAND DESCRIPTION  ---- -->
-<!-- ---------------------------- -->
-<div id="band" class="container text-center " >
-  <h3>Bad Cover</h3>
-  <!--<br>-->
-  <!--<p><em>We love music!</em></p>-->
-  <p><strong>La primera la reconeixes. A la segona ja balles.</strong></p>
-  <p>Som Bad Cover, vuit músics de Sant Cugat del Vallès amb dues veus, un saxo i un repertori que va d’Amy Winehouse a Muse, passant per Jamiroquai i Diana Ross. Toquem versions de pop, soul i funk en directe, d’aquelles que comences taral·lejant i acabes cantant a ple pulmó.</p>
-</div>
-
-<!-- ---------------------------- -->
-<!-- ---   END BAND DESCRIPTION  ---- -->
-<!-- ---------------------------- -->
-
-
-    <!-- ---------------------------- -->
-    <section class="container text-center">
-      <h4>Formació actual</h4>
-      <ul class="row list-unstyled formation">
-        <li class="col-xs-6 col-sm-3"><img src="assets/img/bad-cover-2026/cristina.jpg" alt="" loading="lazy"><br><strong>Cristina Trenchs</strong><br>Veu principal</li>
-        <li class="col-xs-6 col-sm-3"><img src="assets/img/bad-cover-2026/maria.jpg" alt="" loading="lazy"><br><strong>Maria Nadeu</strong><br>Veu</li>
-        <li class="col-xs-6 col-sm-3"><img src="assets/img/bad-cover-2026/sergio.jpg" alt="" loading="lazy"><br><strong>Sergio Osuna</strong><br>Guitarra i cors</li>
-        <li class="col-xs-6 col-sm-3"><img src="assets/img/bad-cover-2026/arne.jpg" alt="" loading="lazy"><br><strong>Arne Svindland</strong><br>Guitarra i cors</li>
-        <li class="col-xs-6 col-sm-3"><img src="assets/img/bad-cover-2026/david.jpg" alt="" loading="lazy"><br><strong>David Moya</strong><br>Teclats</li>
-        <li class="col-xs-6 col-sm-3"><img src="assets/img/bad-cover-2026/ivan.jpg" alt="" loading="lazy"><br><strong>Ivan Erill</strong><br>Baix</li>
-        <li class="col-xs-6 col-sm-3"><img src="assets/img/bad-cover-2026/ferran.jpg" alt="" loading="lazy"><br><strong>Ferran Urgell</strong><br>Bateria i cors</li>
-        <li class="col-xs-6 col-sm-3"><img src="assets/img/bad-cover-2026/raul.jpg" alt="" loading="lazy"><br><strong>Raúl S. López</strong><br>Saxòfon</li>
+    </section>
+    <section class="wrap" id="band">
+      <h2>La banda</h2><div class="intro"><p>Som Bad Cover, vuit músics de Sant Cugat del Vallès amb dues veus, un saxo i un repertori que va d’Amy Winehouse a Muse, passant per Jamiroquai i Diana Ross. Toquem versions de pop, soul i funk en directe, d’aquelles que comences taral·lejant i acabes cantant a ple pulmó.</p></div>
+      <div class="gallery">
+        <figure><img src="assets/img/bad-cover-2026/banda-grup.jpg" alt="Fotografia de grup de Bad Cover" loading="lazy"></figure>
+        <figure><img src="assets/img/bad-cover-2026/banda-public.jpg" alt="El públic de Bad Cover a la sala UREF" loading="lazy"></figure>
+      </div>
+      <h3>Formació actual</h3>
+      <ul class="formation">
+        <li><img src="assets/img/bad-cover-2026/cristina.jpg" alt="" loading="lazy"><strong>Cristina Trenchs</strong><br>Veu principal</li>
+        <li><img src="assets/img/bad-cover-2026/maria.jpg" alt="" loading="lazy"><strong>Maria Nadeu</strong><br>Veu</li>
+        <li><img src="assets/img/bad-cover-2026/sergio.jpg" alt="" loading="lazy"><strong>Sergio Osuna</strong><br>Guitarra i cors</li>
+        <li><img src="assets/img/bad-cover-2026/arne.jpg" alt="" loading="lazy"><strong>Arne Svindland</strong><br>Guitarra i cors</li>
+        <li><img src="assets/img/bad-cover-2026/david.jpg" alt="" loading="lazy"><strong>David Moya</strong><br>Teclats</li>
+        <li><img src="assets/img/bad-cover-2026/ivan.jpg" alt="" loading="lazy"><strong>Ivan Erill</strong><br>Baix</li>
+        <li><img src="assets/img/bad-cover-2026/ferran.jpg" alt="" loading="lazy"><strong>Ferran Urgell</strong><br>Bateria i cors</li>
+        <li><img src="assets/img/bad-cover-2026/raul.jpg" alt="" loading="lazy"><strong>Raúl S. López</strong><br>Saxòfon</li>
       </ul>
     </section>
-
-    <!-- -------   VIDEO   ---------- -->
-    <!-- ---------------------------- -->
-
-    <section id="video" class="container">
-      <h3>Vídeos en directe</h3>
-      <article style="margin-top: 24px;">
-        <h4>Crazy</h4>
-        <p>Sala UREF de la Floresta (Sant Cugat)</p>
-        <div class="embed-responsive embed-responsive-16by9">
-          <video class="embed-responsive-item" controls preload="none" playsinline
-                 poster="assets/img/bad-cover-2026/banda-directe.jpg" aria-label="Crazy en directe">
-            <source src="assets/video/crazy-uref-2026.mp4" type="video/mp4">
-            El navegador no pot reproduir aquest vídeo.
-          </video>
-        </div>
-      </article>
-      <article style="margin-top: 24px;">
-        <h4>Back to Black</h4>
-        <p>Sala UREF de la Floresta (Sant Cugat)</p>
-        <div class="embed-responsive embed-responsive-16by9">
-          <video class="embed-responsive-item" controls preload="none" playsinline
-                 poster="assets/img/bad-cover-2026/banda-directe.jpg" aria-label="Back to Black en directe">
-            <source src="assets/video/back-to-black-uref-2026.mp4" type="video/mp4">
-            El navegador no pot reproduir aquest vídeo.
-          </video>
-        </div>
-      </article>
-    </section>
-
-    <!-- ---------------------------- -->
-    <!-- -------   END VIDEO   ------ -->
-    <!-- ---------------------------- -->
-
-  <!-- ---------------------------- -->
-    <!-- -------   SONGS   ---------- -->
-    <!-- ---------------------------- -->
-    <div id="songs" class="album py-5">
-        <div class="container">
-            <h3 class="text-center">Repertori 2026</h3>
-            <ol class="setlist">
-              <li>Blame It on the Boogie (The Jackson 5)</li>
-              <li>Get Down on It / I’m Coming Out (Kool &amp; the Gang / Diana Ross)</li>
-              <li>Virtual Insanity (Jamiroquai)</li>
-              <li>Back to Black (Amy Winehouse)</li>
-              <li>I Wanna Be Like You (The Jungle Book)</li>
-              <li>Stayin’ Alive (Scary Pockets)</li>
-              <li>Crazy (Scary Pockets)</li>
-              <li>I Will Survive (Cake)</li>
-              <li>Murder on the Dance Floor (Royel Otis)</li>
-              <li>Je veux (Zaz)</li>
-              <li>Only Takes a Night (The Dø)</li>
-              <li>Stuck in the Middle with You (Stealers Wheel)</li>
-              <li>Valerie (Amy Winehouse)</li>
-              <li>Can’t Take My Eyes Off You (Muse)</li>
-              <li>Long Train Runnin’ (The Doobie Brothers)</li>
+    <section class="banded" id="songs">
+      <div class="wrap">
+        <h2>El repertori</h2>
+        <ol class="setlist">
+              <li><span><strong><a href="https://open.spotify.com/track/4bjO87UK7k2etGiz33qo2w" target="_blank" rel="noopener noreferrer" aria-label="Blame It on the Boogie a Spotify (pestanya nova)">Blame It on the Boogie</a></strong><small>The Jackson 5</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/4Cv6ongCvJy9JfSkWVnb5D" target="_blank" rel="noopener noreferrer" aria-label="Get Down on It a Spotify (pestanya nova)">Get Down on It</a> / <a href="https://open.spotify.com/track/3SnGymj6ijE2iuUfWxLo1q" target="_blank" rel="noopener noreferrer" aria-label="I’m Coming Out a Spotify (pestanya nova)">I’m Coming Out</a></strong><small>Kool &amp; the Gang / Diana Ross</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/3Ew1Kt0d6vuGnu10W5b5OM" target="_blank" rel="noopener noreferrer" aria-label="Virtual Insanity a Spotify (pestanya nova)">Virtual Insanity</a></strong><small>Jamiroquai</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/6XnS5LCexI3TUIaMbhkTbS" target="_blank" rel="noopener noreferrer" aria-label="Back to Black a Spotify (pestanya nova)">Back to Black</a></strong><small>Amy Winehouse</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/2EeVPGHq2I7fjeDfT6LEYX" target="_blank" rel="noopener noreferrer" aria-label="I Wanna Be Like You a Spotify (pestanya nova)">I Wanna Be Like You</a> / <a href="https://open.spotify.com/track/2v4bVS3O0V4ryd0jzHvEAL" target="_blank" rel="noopener noreferrer" aria-label="That Man a Spotify (pestanya nova)">That Man</a></strong><small>The Jungle Book / Caro Emerald</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/5yH1Dmshfq3sVD2VKvroaB" target="_blank" rel="noopener noreferrer" aria-label="Stayin’ Alive a Spotify (pestanya nova)">Stayin’ Alive</a></strong><small>Scary Pockets</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/1iUJ5wJOO7mX0CbEfbwPGn" target="_blank" rel="noopener noreferrer" aria-label="Crazy a Spotify (pestanya nova)">Crazy</a></strong><small>Scary Pockets</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/4THrHKyBL0yaDDw9yg37Zk" target="_blank" rel="noopener noreferrer" aria-label="I Will Survive a Spotify (pestanya nova)">I Will Survive</a></strong><small>Cake</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/1swz9stsbG1p34SJHJqiww" target="_blank" rel="noopener noreferrer" aria-label="Murder on the Dance Floor a Spotify (pestanya nova)">Murder on the Dance Floor</a></strong><small>Royel Otis</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/734dz1YaFITwawPpM25fSt" target="_blank" rel="noopener noreferrer" aria-label="Je veux a Spotify (pestanya nova)">Je veux</a></strong><small>Zaz</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/1O64wOa61aUzJ1s8SQptjS" target="_blank" rel="noopener noreferrer" aria-label="Only Takes a Night a Spotify (pestanya nova)">Only Takes a Night</a></strong><small>The Dø</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/3Vby4nGmtbDo7HDJamOWkT" target="_blank" rel="noopener noreferrer" aria-label="Stuck in the Middle with You a Spotify (pestanya nova)">Stuck in the Middle with You</a></strong><small>Stealers Wheel</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/6kopmMZiyLmw7h66uXcXR7" target="_blank" rel="noopener noreferrer" aria-label="Valerie a Spotify (pestanya nova)">Valerie</a></strong><small>Amy Winehouse</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/3Y4m9Td603gbfMB86UNafs" target="_blank" rel="noopener noreferrer" aria-label="Can’t Take My Eyes Off You a Spotify (pestanya nova)">Can’t Take My Eyes Off You</a></strong><small>Muse</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/4nXkbcTj3nyww1cHkw5RAP" target="_blank" rel="noopener noreferrer" aria-label="Long Train Runnin’ a Spotify (pestanya nova)">Long Train Runnin’</a></strong><small>The Doobie Brothers</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/2IvetNzSZMH5gwjInoyr18" target="_blank" rel="noopener noreferrer" aria-label="It&#39;s Raining Men a Spotify (pestanya nova)">It&#39;s Raining Men</a></strong><small>The Weather Girls</small></span></li>
+            <li><span><strong><a href="https://open.spotify.com/track/3MeL7vAsVbgSrGFd0HioaJ" target="_blank" rel="noopener noreferrer" aria-label="Forget You a Spotify (pestanya nova)">Forget You</a></strong><small>CeeLo Green</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj" target="_blank" rel="noopener noreferrer" aria-label="Billie Jean a Spotify (pestanya nova)">Billie Jean</a></strong><small>Michael Jackson</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/6rpv0ajl2NHpHupD234NhQ" target="_blank" rel="noopener noreferrer" aria-label="Freedom a Spotify (pestanya nova)">Freedom</a></strong><small>Soundtrack of Your Life</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/6Yg3gGtLuZTyZ8i4zGUaJa" target="_blank" rel="noopener noreferrer" aria-label="In Hell I&#39;ll Be in Good Company a Spotify (pestanya nova)">In Hell I&#39;ll Be in Good Company</a></strong><small>The Dead South</small></span></li>
+              <li><span><strong><a href="https://open.spotify.com/track/2T3jgoAMbBXiMMD8pSc6QL" target="_blank" rel="noopener noreferrer" aria-label="This Is the Life a Spotify (pestanya nova)">This Is the Life</a></strong><small>Amy Macdonald</small></span></li>
             </ol>
-        </div>
-    </div>
-
-    <!-- ---------------------------- -->
-    <!-- -------   END SONGS   ------ -->
-    <!-- ---------------------------- -->
-
-
-<!-- Footer -->
-<section id="contacte" class="container" aria-labelledby="contacte-title">
-  <h3 id="contacte-title" class="text-center">Contacte i contractació</h3>
-  <p class="text-center">
-    <a href="mailto:bcoverband@gmail.com">bcoverband@gmail.com</a>
-    · <a href="tel:+34647554750">647 554 750</a>
-  </p>
-  <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:16px 0 24px;">
-    <a href="https://www.instagram.com/badcoverband/" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #e1306c;border-radius:8px;color:#fff;background:#222;font-weight:bold;">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f05b90" stroke-width="2" aria-hidden="true" focusable="false">
+      </div>
+    </section>
+    <section id="contacte" aria-labelledby="contacte-title">
+      <div class="wrap">
+      <p class="section-label">Contacte i contractació</p><h2 id="contacte-title">Ens veiem a la pista?</h2>
+      <div class="contact-grid">
+        <div>
+          <p class="booking-copy">Si programes música en directe o prepares una festa, explica&#8217;ns on, quan i quin ambient hi vols crear.</p><div class="links"><a href="mailto:bcoverband@gmail.com">bcoverband@gmail.com</a><a href="tel:+34647554750">647 554 750</a></div>
+          <div class="social"><a href="https://www.instagram.com/badcoverband/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f05b90" stroke-width="2" aria-hidden="true" focusable="false">
         <rect x="3" y="3" width="18" height="18" rx="5"/>
         <circle cx="12" cy="12" r="4"/>
         <circle cx="17.5" cy="6.5" r="1" fill="#f05b90" stroke="none"/>
-      </svg>
-      Instagram
-    </a>
-    <a href="https://www.youtube.com/@badcoverband?app=desktop" style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #ff3333;border-radius:8px;color:#fff;background:#222;font-weight:bold;">
-      <svg width="24" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      </svg><span>Instagram</span></a><a href="https://www.youtube.com/@badcoverband?app=desktop"><svg width="24" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <rect x="1" y="4" width="22" height="16" rx="5" fill="#ff0000"/>
         <path d="M10 8l6 4-6 4z" fill="#fff"/>
-      </svg>
-      YouTube
-    </a>
-  </div>
-  <form class="contact-form" action="https://formsubmit.co/bcoverband@gmail.com" method="post"
+      </svg><span>YouTube</span></a></div>
+        </div>
+        <form class="contact-form" action="#contacte" method="post"
         aria-describedby="contacte-info">
     <input type="hidden" name="_subject" value="Nou missatge des del web de Bad Cover">
     <div class="form-group">
@@ -426,47 +146,42 @@
     <p id="contacte-info">En enviar el formulari, FormSubmit ens farà arribar el missatge per correu electrònic.</p>
     <button type="submit" class="btn btn-default">Envia el missatge</button>
   </form>
-</section>
-
-<footer class="text-center bg-1">
-      <div class="container">
-          <!--<p class="float-right"><a href="#">Back To Top</a></p>-->
-  </div>
-    <div class="text-center"><a href="#myPage"><img alt="Bad Cover"  src="assets/img/badcoverlogo.png" height="100"/></a></div>
-  <!--<div class="text-center"><a href="http://winwin-project.net/"><img alt="winwin-project"  src="assets/img/winwin_small.png" height="100"/></div>-->
-
-  </footer>
-
+      </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#myPage"><img src="assets/img/badcoverlogo.png" alt="Bad Cover, tornar a l’inici" width="58" height="58" loading="lazy"></a><a href="botiga.html">Merch</a></footer>
 <script>
-$(document).ready(function(){
-  // Initialize Tooltip
-  $('[data-toggle="tooltip"]').tooltip(); 
-  
-  // Add smooth scrolling to all links in navbar + footer link
-  $(".navbar a, footer a[href='#myPage']").on('click', function(event) {
-
-    // Make sure this.hash has a value before overriding default behavior
-    if (this.hash !== "") {
-
-      // Prevent default anchor click behavior
-      event.preventDefault();
-
-      // Store hash
-      var hash = this.hash;
-
-      // Using jQuery's animate() method to add smooth page scroll
-      // The optional number (900) specifies the number of milliseconds it takes to scroll to the specified area
-      $('html, body').animate({
-        scrollTop: Math.max(0, $(hash).offset().top - $(".navbar").outerHeight())
-      }, 900, function(){
-   
-        // Add hash (#) to URL when done scrolling (default click behavior)
-        window.location.hash = hash;
-      });
-    } // End if
+  const contact = document.querySelector(".contact-form");
+  const feedback = document.createElement("p");
+  feedback.setAttribute("role", "status");
+  contact.append(feedback);
+  document.querySelector("#contacte-info").textContent =
+    "Versió beta. Pots provar el formulari sense enviar cap missatge.";
+  contact.addEventListener("submit", (event) => {
+    event.preventDefault();
+    feedback.textContent = "Formulari validat. Prova completada sense enviar cap missatge.";
   });
-})
 </script>
-
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
