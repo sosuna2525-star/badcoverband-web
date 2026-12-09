@@ -1,41 +1,33 @@
 const film = document.querySelector("[data-film]");
-const toggle = document.querySelector("[data-motion]");
 const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
 const hero = film.closest(".hero");
-const clipLength = 12;
+const motionDurationMs = 5000;
 
-let motionEnabled = !motionPreference.matches;
-let heroVisible = true;
+let heroVisible = !("IntersectionObserver" in window);
+let motionTimer;
+let motionFinished = false;
 
 function updateMotion() {
-  document.body.classList.toggle("motion-enabled", motionEnabled);
-  toggle.textContent = motionEnabled ? "Posa en pausa" : "Activa el moviment";
-  if (!motionEnabled || !heroVisible) {
+  const shouldPlay = !motionPreference.matches && heroVisible && !motionFinished;
+  document.body.classList.toggle("motion-enabled", shouldPlay);
+  if (!shouldPlay) {
     film.pause();
     return;
   }
 
+  if (motionTimer === undefined) {
+    motionTimer = window.setTimeout(() => {
+      motionFinished = true;
+      updateMotion();
+    }, motionDurationMs);
+  }
   if (!film.hasAttribute("src")) film.src = film.dataset.src;
   film.play().catch(() => {
     // The original photo remains available when autoplay is blocked.
   });
 }
 
-film.addEventListener("timeupdate", () => {
-  if (film.currentTime >= clipLength) film.currentTime = 0;
-});
-film.addEventListener("ended", () => {
-  film.currentTime = 0;
-  updateMotion();
-});
-toggle.addEventListener("click", () => {
-  motionEnabled = !motionEnabled;
-  updateMotion();
-});
-motionPreference.addEventListener("change", () => {
-  motionEnabled = !motionPreference.matches;
-  updateMotion();
-});
+motionPreference.addEventListener("change", updateMotion);
 
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(([entry]) => {
@@ -45,7 +37,6 @@ if ("IntersectionObserver" in window) {
   observer.observe(hero);
 }
 
-toggle.hidden = false;
 updateMotion();
 
 
